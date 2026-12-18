@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Isaac Balintay — Building small AI models that run locally" width="100%"/>
+  <a href="https://balintayisaac.github.io/"><img src="assets/banner.svg" alt="Isaac Balintay — Building small AI models that run locally" width="100%"/></a>
 </div>
 
 <div align="center">
@@ -8,6 +8,10 @@
   <img src="https://img.shields.io/badge/local--first-22D3EE?style=flat-square"/>
   <img src="https://img.shields.io/badge/measured-honestly-F2A93B?style=flat-square"/>
   <img src="https://img.shields.io/badge/open%20to-remote%20work-14B8A6?style=flat-square"/>
+</div>
+
+<div align="center">
+  <a href="https://balintayisaac.github.io/"><img src="https://img.shields.io/badge/portfolio-website-818CF8?style=flat-square" alt="Portfolio website"/></a>
 </div>
 
 <p align="center">
@@ -20,12 +24,21 @@
 
 Most local-LLM tooling assumes a 32 GB workstation with a discrete GPU. I work on the other case: small, local-first AI systems that still feel useful on the machine people actually own. If a claim can't be verified by running a command, it doesn't ship.
 
-## Current work
+<p align="center">
+  <a href="https://balintayisaac.github.io/"><img src="assets/og-card.svg" alt="Isaac Balintay — small models, real work" width="80%"/></a>
+</p>
 
-| Project | What it is |
-|---|---|
-| **Syntara** | A local-first agentic coding system for an 8 GB CPU-only laptop. One resident model (`Spark-X2.6-4B` Q4_K_M base control), a fail-closed Bubblewrap sandbox with a minimal read-only allowlist, an external verifier that alone may certify a task done, and frozen evaluation suites whose numbers must come from validated result artifacts. **Pre-release:** harness and suites are built; no fine-tuned adapter or weights are published yet. |
-| **RewindLLM** | Inspect per-token logprobs, logits and Shannon entropy of local LLMs, rewind the KV cache in ~0.07 ms, and fork any token into an independent branch. A llama.cpp logprobs viewer and KV-cache inspector. [Repo](https://github.com/balintayisaac/RewindLLM) |
+## Projects
+
+| | Project | What it is |
+|---|---|---|
+| <img src="assets/syntara-mark.svg" width="64" alt="Syntara logo"/> | **Syntara**<br><sub>Agentic coding · pre-release</sub> | A local-first agentic coding system for an 8 GB CPU-only laptop. One resident model (Spark-X2.6-4B Q4_K_M base control), a fail-closed Bubblewrap sandbox with a minimal read-only allowlist, an external verifier that alone may certify a task done, and frozen evaluation suites whose numbers must come from validated result artifacts. **Pre-release:** harness and suites are built; no fine-tuned adapter or weights are published yet. |
+| <img src="assets/rewindllm-mark.svg" width="64" alt="RewindLLM logo"/> | **RewindLLM**<br><sub>Local inference tooling · open source</sub> | A time-travel debugger for local LLMs. Inspect per-token logprobs, logits and Shannon entropy, rewind the KV cache in about 0.07 ms, and fork any token into an independent branch — driving llama.cpp directly. [Repo](https://github.com/balintayisaac/RewindLLM) |
+| <img src="assets/musang-mark.svg" width="64" alt="Musang logo"/> | **Musang**<br><sub>Open-model research · private</sub> | Open-model and agent research — experiments in free-tier model access, agent workflows, and what small models can genuinely do without a cloud budget. Kept private while it is still a workbench. |
+
+## Portfolio website
+
+The full site lives at **[balintayisaac.github.io](https://balintayisaac.github.io/)** — built as one static page with no trackers and no external scripts. Source: [`index.html`](index.html).
 
 ### Measured, not claimed
 
@@ -33,6 +46,7 @@ Most local-LLM tooling assumes a 32 GB workstation with a discrete GPU. I work o
 |---|---|
 | Frozen strict tool-call suite, Syntara base control (n=64) | **63/64 = 98.4%** strict tool+value · Wilson 95% CI 91.7%–99.7% |
 | Tool/argument-schema adherence | **64/64 = 100.0%** · Wilson 95% CI 94.3%–100.0% |
+| Legacy audited history, Trinity n=60, pre-schema harness | schema adherence 76.7% vs 21.7% · strict tool+value 25.0% vs 6.7% |
 
 Measured with seed 13, greedy decoding, zero infrastructure errors, on the pinned base control. Full provenance lives in the result artifact.
 
