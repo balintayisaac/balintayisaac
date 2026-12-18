@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" role="img" aria-label="Divider">
+  <line x1="0" y1="12" x2="632" y2="12" stroke="#22262E" stroke-width="1"/>
+  <rect x="636" y="8" width="8" height="8" fill="#F2A93B"/>
+  <line x1="648" y1="12" x2="1280" y2="12" stroke="#22262E" stroke-width="1"/>
+</svg>
