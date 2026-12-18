@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/local--first-38E1FF?style=flat-square&labelColor=0A0C10" alt="Local-first">
   <img src="https://img.shields.io/badge/measured-honestly-F5A623?style=flat-square&labelColor=0A0C10" alt="Measured honestly">
   <img src="https://img.shields.io/badge/open%20to-remote%20work-34D399?style=flat-square&labelColor=0A0C10" alt="Open to remote work">
-  <a href="https://balintayisaac.github.io/"><img src="https://img.shields.io/badge/portfolio-3D%20%2F%204D-818CF8?style=flat-square&labelColor=0A0C10" alt="Portfolio"></a>
+  <a href="https://balintayisaac.github.io/balintayisaac/"><img src="https://img.shields.io/badge/portfolio-WebGL%203D%20%2F%204D-818CF8?style=flat-square&labelColor=0A0C10" alt="Portfolio"></a>
 </div>
 
 <p align="center"><em>Local-first AI systems for the machine people actually own — one resident model, hard containment boundaries, and numbers that only count when a frozen suite and a result artifact can back them.</em></p>
@@ -52,13 +52,13 @@ Every published figure carries a suite hash, a seed, and a Wilson confidence int
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
 
-## Portfolio
+## Portfolio — WebGL 3D / 4D stage
 
-<a href="https://balintayisaac.github.io/">
-  <img src="assets/og-card.svg" width="100%" alt="Isaac Balintay — Small models. Real work. Open the 3D portfolio">
+<a href="https://balintayisaac.github.io/balintayisaac/">
+  <img src="assets/og-card.svg" width="100%" alt="Isaac Balintay — Small models. Real work. Open the WebGL 3D portfolio">
 </a>
 
-<p align="center"><a href="https://balintayisaac.github.io/"><strong>balintayisaac.github.io</strong></a> — interactive 3D/4D stage, project details, and the measured record.</p>
+<p align="center"><a href="https://balintayisaac.github.io/balintayisaac/"><strong>balintayisaac.github.io/balintayisaac</strong></a> — live interactive Three.js hero, scroll-driven 3D project rail, isometric architecture stack, and the measured record.</p>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
 
