@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Isaac Balintay — Building small AI models that run locally">
+  <title>Isaac Balintay — Building small AI models that run locally</title>
+  <rect width="1200" height="300" fill="#0A0C10"/>
+  <g font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" fill="#6F7681" font-size="13" letter-spacing="1.6">
+    <text x="72" y="64">ISAAC BALINTAY / PHILIPPINES</text>
+    <text x="1128" y="64" text-anchor="end">PORTFOLIO / 2026</text>
+  </g>
+  <text x="72" y="148" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="600" letter-spacing="-2" fill="#EDEFF2">Isaac Balintay</text>
+  <text x="74" y="192" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" fill="#9AA0AA">Building small AI models that run locally.</text>
+  <line x1="72" y1="236" x2="1128" y2="236" stroke="#22262E" stroke-width="1"/>
+  <text x="72" y="268" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#6F7681">local-first / 8 GB laptop / CPU-only / measured honestly</text>
+  <rect x="900" y="256" width="10" height="10" fill="#F2A93B"/>
+  <text x="1128" y="268" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#6F7681">syntara / rewindllm</text>
+</svg>
