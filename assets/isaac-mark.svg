@@ -1,34 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="im3-title im3-desc">
-  <title id="im3-title">Isaac Balintay — 3D monogram</title>
-  <desc id="im3-desc">A 3D glass tile holding a beveled IB monogram, concentric glow rings, a rotating dashed orbit and a glowing amber cube.</desc>
-  <defs>
-    <linearGradient id="im3-plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16213A"/><stop offset="0.5" stop-color="#0B1220"/><stop offset="1" stop-color="#060910"/></linearGradient>
-    <linearGradient id="im3-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FE8FF" stop-opacity="0.7"/><stop offset="0.5" stop-color="#334155" stop-opacity="0.3"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.6"/></linearGradient>
-    <linearGradient id="im3-text" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#DCE5F7"/><stop offset="1" stop-color="#8FA2C4"/></linearGradient>
-    <linearGradient id="im3-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE2A8"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
-    <radialGradient id="im3-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
-    <filter id="im3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/></filter>
-    <style>
-      @keyframes im3-spin { to { transform: rotate(360deg); } }
-      @keyframes im3-pulse { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
-      .im3-arc { transform-origin: 128px 128px; animation: im3-spin 32s linear infinite; }
-      .im3-glow { animation: im3-pulse 4.5s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) { .im3-arc,.im3-glow { animation: none; } }
-    </style>
-  </defs>
-  <rect width="256" height="256" rx="52" fill="url(#im3-plate)"/>
-  <rect x="2" y="2" width="252" height="252" rx="50" fill="none" stroke="url(#im3-edge)" stroke-width="3"/>
-  <rect x="14" y="14" width="228" height="70" rx="38" fill="#FFFFFF" opacity="0.05"/>
-  <circle cx="128" cy="128" r="94" fill="url(#im3-glow)"/>
-  <circle cx="128" cy="128" r="96" fill="none" stroke="#2D3D5C" stroke-width="1.5"/>
-  <circle cx="128" cy="128" r="80" fill="none" stroke="#24344F" stroke-width="1.5"/>
-  <circle class="im3-arc" cx="128" cy="128" r="70" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round"/>
-  <g filter="url(#im3-shadow)">
-    <text x="132" y="155" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="82" font-weight="700" letter-spacing="-4" fill="#1B2A44">IB</text>
-    <text x="130" y="151" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="82" font-weight="700" letter-spacing="-4" fill="#334B72">IB</text>
-    <text x="128" y="147" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="82" font-weight="700" letter-spacing="-4" fill="url(#im3-text)">IB</text>
-  </g>
-  <rect class="im3-glow" x="172" y="166" width="16" height="16" rx="3" fill="url(#im3-amber)" filter="url(#im3-shadow)"/>
-  <rect x="76" y="182" width="40" height="2" rx="1" fill="#334155"/>
-  <rect x="172" y="70" width="6" height="6" rx="1.5" fill="#22D3EE" opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t d">
+  <title id="t">Isaac Balintay — IB stamp</title>
+  <desc id="d">Flat printed mark: a black ink square holding the letters IB in heavy paper-white grotesque, with an orange square at the lower right.</desc>
+  <rect width="256" height="256" fill="#E8EAE4"/>
+  <rect x="10" y="10" width="236" height="236" fill="none" stroke="#121416" stroke-width="2"/>
+  <rect x="19" y="19" width="218" height="218" fill="#121416"/>
+  <g aria-hidden="true" ><title>IB</title><path transform="translate(92.00 173.00)" d="M4.8 0V-80.5H24.4V0ZM29.1 0V-80.5H57.5Q63.8 -80.5 69 -79.2Q74.1 -77.9 77.9 -75.3Q81.7 -72.6 83.7 -68.6Q85.8 -64.6 85.8 -59.1Q85.8 -54 83.9 -50.3Q82 -46.6 78 -44.4Q74.1 -42.3 68 -41.6V-40.3Q78.7 -39.5 83.8 -34.7Q88.9 -29.8 88.9 -21.3Q88.9 -14.1 85.5 -9.4Q82 -4.7 75.6 -2.4Q69.1 0 59.7 0ZM48.1 -15.1H58.4Q63.9 -15.1 66.8 -17.4Q69.6 -19.7 69.6 -24.2Q69.6 -29 66.3 -31.6Q63 -34.2 56.8 -34.2H48.1ZM48.1 -46.6H55.3Q61.2 -46.6 64 -49Q66.9 -51.4 66.9 -56.2Q66.9 -60.8 64.2 -63.2Q61.6 -65.5 56.2 -65.5H48.1Z" fill="#E8EAE4"/></g>
+  <rect x="170" y="178" width="26" height="26" fill="#FF4D1C"/>
+
 </svg>

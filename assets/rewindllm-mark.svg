@@ -1,35 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="rw3-title rw3-desc">
-  <title id="rw3-title">RewindLLM — 3D rewind mark</title>
-  <desc id="rw3-desc">A 3D glass tile with two extruded left-pointing chevrons, motion trails, and an amber pause cube.</desc>
-  <defs>
-    <linearGradient id="rw3-plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171F3E"/><stop offset="0.5" stop-color="#0B1020"/><stop offset="1" stop-color="#060810"/></linearGradient>
-    <linearGradient id="rw3-chev" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#C7D2FE"/><stop offset="1" stop-color="#7C8CF8"/></linearGradient>
-    <linearGradient id="rw3-chev2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
-    <linearGradient id="rw3-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FE8FF" stop-opacity="0.65"/><stop offset="0.5" stop-color="#334155" stop-opacity="0.3"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.65"/></linearGradient>
-    <radialGradient id="rw3-glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#818CF8" stop-opacity="0.28"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
-    <linearGradient id="rw3-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3AB"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
-    <filter id="rw3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.65"/></filter>
-    <style>
-      @keyframes rw3-slide { 0%,100% { transform: translateX(0); } 50% { transform: translateX(-5px); } }
-      .rw3-a { animation: rw3-slide 5.5s ease-in-out infinite; }
-      .rw3-b { animation: rw3-slide 5.5s ease-in-out infinite; animation-delay: -1.2s; }
-      @media (prefers-reduced-motion: reduce) { .rw3-a,.rw3-b { animation: none; } }
-    </style>
-  </defs>
-  <rect width="256" height="256" rx="52" fill="url(#rw3-plate)"/>
-  <rect x="2" y="2" width="252" height="252" rx="50" fill="none" stroke="url(#rw3-edge)" stroke-width="3"/>
-  <rect x="14" y="14" width="228" height="70" rx="38" fill="#FFFFFF" opacity="0.05"/>
-  <circle cx="128" cy="128" r="102" fill="url(#rw3-glow)"/>
-  <circle cx="128" cy="128" r="96" fill="none" stroke="#2D3D5C" stroke-width="1.5"/>
-  <g opacity="0.28" stroke="#A5B4FC" stroke-width="2" stroke-linecap="round">
-    <path d="M208 94 H236"/><path d="M204 112 H232"/><path d="M204 146 H230"/><path d="M208 164 H236"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t d">
+  <title id="t">RewindLLM — rewind mark</title>
+  <desc id="d">Flat printed tile: two heavy left-pointing rewind chevrons, ink over blue, with a pair of orange pause bars on cool paper.</desc>
+  <rect width="256" height="256" fill="#E8EAE4"/>
+  <rect x="10" y="10" width="236" height="236" fill="none" stroke="#121416" stroke-width="2"/>
+  <g transform="translate(0 4)">
+    <path d="M180 66 L104 128 L180 190" fill="none" stroke="#121416" stroke-width="26" stroke-linejoin="miter"/>
+    <path d="M228 66 L152 128 L228 190" fill="none" stroke="#2447E8" stroke-width="26" stroke-linejoin="miter"/>
   </g>
-  <g filter="url(#rw3-shadow)">
-    <path class="rw3-a" d="M166 80 L110 128 L166 176" fill="none" stroke="#1B2440" stroke-width="24" stroke-linejoin="miter" transform="translate(7,8)"/>
-    <path class="rw3-a" d="M166 80 L110 128 L166 176" fill="none" stroke="url(#rw3-chev)" stroke-width="22" stroke-linejoin="miter"/>
-    <path class="rw3-b" d="M206 82 L150 128 L206 174" fill="none" stroke="#232060" stroke-width="24" stroke-linejoin="miter" transform="translate(7,8)"/>
-    <path class="rw3-b" d="M206 82 L150 128 L206 174" fill="none" stroke="url(#rw3-chev2)" stroke-width="22" stroke-linejoin="miter"/>
-    <rect x="76" y="168" width="16" height="16" rx="3" fill="url(#rw3-amber)"/>
-    <rect x="80" y="172" width="6" height="4" rx="1" fill="#FFF3D6" opacity="0.65"/>
-  </g>
+  <rect x="46" y="188" width="10" height="26" fill="#FF4D1C"/>
+  <rect x="64" y="188" width="10" height="26" fill="#FF4D1C"/>
+  <g fill="#121416"><rect x="214" y="26" width="16" height="2"/><rect x="221" y="19" width="2" height="16"/></g>
+
 </svg>

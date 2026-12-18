@@ -1,11 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Isaac Balintay">
-  <defs>
-    <linearGradient id="fv3-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16213A"/><stop offset="1" stop-color="#060910"/></linearGradient>
-    <linearGradient id="fv3-ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#9FB2D4"/></linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="url(#fv3-bg)"/>
-  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.5"/>
-  <path d="M22 16H46V30H22V48H44" fill="none" stroke="#1B2A44" stroke-width="7" stroke-linejoin="miter" transform="translate(2,2)"/>
-  <path d="M22 16H46V30H22V48H44" fill="none" stroke="url(#fv3-ink)" stroke-width="7" stroke-linejoin="miter"/>
-  <rect x="42" y="42" width="8" height="8" rx="1.5" fill="#F2A93B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="t d">
+  <title id="t">Isaac Balintay — IB</title>
+  <desc id="d">A black square with paper-white IB initials and an orange corner square.</desc>
+  <rect width="64" height="64" fill="#121416"/>
+  <g aria-hidden="true" ><title>IB</title><path transform="translate(12.00 43.00)" d="M1.6 0V-19.8H6.4V0ZM8.5 0V-19.8H15.9Q17.4 -19.8 18.7 -19.5Q20 -19.2 21 -18.5Q22 -17.9 22.5 -16.9Q23 -15.9 23 -14.5Q23 -13.2 22.5 -12.3Q22.1 -11.5 21.1 -11Q20.1 -10.4 18.6 -10.3V-9.8Q21.2 -9.7 22.5 -8.5Q23.8 -7.3 23.8 -5.2Q23.8 -3.5 22.9 -2.3Q22.1 -1.2 20.4 -0.6Q18.8 0 16.4 0ZM13.1 -3.7H16.1Q17.6 -3.7 18.3 -4.3Q19 -4.8 19 -6Q19 -7.2 18.2 -7.8Q17.3 -8.5 15.7 -8.5H13.1ZM13.1 -11.5H15.2Q16.8 -11.5 17.6 -12Q18.4 -12.6 18.4 -13.8Q18.4 -15 17.7 -15.5Q17 -16.1 15.5 -16.1H13.1Z" fill="#E8EAE4"/></g>
+  <rect x="43" y="43" width="10" height="10" fill="#FF4D1C"/>
+
 </svg>
