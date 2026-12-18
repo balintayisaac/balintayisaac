@@ -1,17 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="syntara-mark-title syntara-mark-desc">
-  <title id="syntara-mark-title">Syntara</title>
-  <desc id="syntara-mark-desc">A single struck S in ink on a square plate. Three notches divide its middle bar into a measured rule; a solid amber square ends the stroke. The verifier is the only full stop.</desc>
-  <style>
-    @keyframes st-glow { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
-    .st-stop { animation: st-glow 4.5s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) { .st-stop { animation: none; } }
-  </style>
-  <rect width="256" height="256" fill="#0A0C10"/>
-  <path d="M92 68H180V120H92V188H168" fill="none" stroke="#EDEFF2" stroke-width="26" stroke-linecap="butt" stroke-linejoin="miter"/>
-  <g fill="#0A0C10">
-    <rect x="106" y="107" width="10" height="26"/>
-    <rect x="126" y="107" width="10" height="26"/>
-    <rect x="146" y="107" width="10" height="26"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="sm3-title sm3-desc">
+  <title id="sm3-title">Syntara — 3D Trace Sigil</title>
+  <desc id="sm3-desc">A 3D glass tile with an extruded Trace Sigil S, three measured notches, and a glowing amber verifier cube.</desc>
+  <defs>
+    <linearGradient id="sm3-plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17233B"/><stop offset="0.5" stop-color="#0B1220"/><stop offset="1" stop-color="#060910"/></linearGradient>
+    <linearGradient id="sm3-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FE8FF" stop-opacity="0.7"/><stop offset="0.5" stop-color="#334155" stop-opacity="0.3"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.6"/></linearGradient>
+    <linearGradient id="sm3-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#DCE6FA"/><stop offset="1" stop-color="#8FA8D8"/></linearGradient>
+    <linearGradient id="sm3-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3AB"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+    <radialGradient id="sm3-glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.24"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <filter id="sm3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.65"/></filter>
+    <style>
+      @keyframes sm3-pulse { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes sm3-spin { to { transform: rotate(360deg); } }
+      .sm3-stop { animation: sm3-pulse 4s ease-in-out infinite; }
+      .sm3-arc { transform-origin: 128px 128px; animation: sm3-spin 40s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .sm3-stop,.sm3-arc { animation: none; } }
+    </style>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#sm3-plate)"/>
+  <rect x="2" y="2" width="252" height="252" rx="50" fill="none" stroke="url(#sm3-edge)" stroke-width="3"/>
+  <rect x="14" y="14" width="228" height="70" rx="38" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="128" cy="124" r="104" fill="url(#sm3-glow)"/>
+  <circle class="sm3-arc" cx="128" cy="128" r="104" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="2 14" opacity="0.55"/>
+  <g filter="url(#sm3-shadow)" transform="translate(4,4)">
+    <path d="M92 68H180V120H92V188H168" fill="none" stroke="#1C2B45" stroke-width="26" stroke-linejoin="miter" transform="translate(10,10)"/>
+    <path d="M92 68H180V120H92V188H168" fill="none" stroke="#40557C" stroke-width="26" stroke-linejoin="miter" transform="translate(5,5)"/>
+    <path d="M92 68H180V120H92V188H168" fill="none" stroke="url(#sm3-s)" stroke-width="26" stroke-linejoin="miter"/>
+    <g fill="#0A101C">
+      <rect x="106" y="107" width="10" height="26"/><rect x="126" y="107" width="10" height="26"/><rect x="146" y="107" width="10" height="26"/>
+    </g>
+    <rect class="sm3-stop" x="167" y="175" width="26" height="26" rx="3" fill="url(#sm3-amber)"/>
+    <rect x="171" y="179" width="12" height="5" rx="2" fill="#FFF3D6" opacity="0.6"/>
   </g>
-  <rect class="st-stop" x="167" y="175" width="26" height="26" fill="#F2A93B"/>
 </svg>

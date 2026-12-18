@@ -1,20 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title og-desc">
-  <title id="og-title">Isaac Balintay — small models, real work</title>
-  <desc id="og-desc">Social card on a dark plate: Small models. Real work. Building local-first AI systems on an 8 GB CPU-only laptop. Syntara, RewindLLM, Musang.</desc>
-  <rect width="1200" height="630" fill="#0A0C10"/>
-  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#22262E" stroke-width="1"/>
-  <text x="88" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#6F7681">ISAAC BALINTAY / PHILIPPINES</text>
-  <text x="1112" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#6F7681">LOCAL-FIRST AI / 2026</text>
-  <text x="88" y="268" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="600" letter-spacing="-4" fill="#EDEFF2">Small models.</text>
-  <text x="88" y="366" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="600" letter-spacing="-4" fill="#EDEFF2">Real work.</text>
-  <text x="90" y="424" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" fill="#9AA0AA">Local-first AI systems on an 8 GB CPU-only laptop.</text>
-  <line x1="88" y1="468" x2="1112" y2="468" stroke="#22262E" stroke-width="1"/>
-  <text x="88" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.6" fill="#EDEFF2">SYNTARA / REWINDLLM / MUSANG</text>
-  <g transform="translate(928,170)">
-    <rect x="-8" y="-8" width="176" height="176" fill="none" stroke="#22262E"/>
-    <path d="M52 36H116V72H52V118H106" fill="none" stroke="#EDEFF2" stroke-width="17" stroke-linecap="butt" stroke-linejoin="miter"/>
-    <rect x="98" y="108" width="17" height="17" fill="#F2A93B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og3-title og3-desc">
+  <title id="og3-title">Isaac Balintay — small models, real work (3D)</title>
+  <desc id="og3-desc">A dark 3D social card with glass panels, the title Small models. Real work., and three project tiles for Syntara, RewindLLM and Musang.</desc>
+  <defs>
+    <linearGradient id="og3-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070D"/><stop offset="0.55" stop-color="#0A1122"/><stop offset="1" stop-color="#070A12"/></linearGradient>
+    <radialGradient id="og3-cyan" cx="0.78" cy="0.25" r="0.5"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="og3-violet" cx="0.2" cy="0.85" r="0.48"><stop offset="0" stop-color="#818CF8" stop-opacity="0.2"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="og3-ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#E7ECF6"/><stop offset="1" stop-color="#96A8C8"/></linearGradient>
+    <linearGradient id="og3-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2740"/><stop offset="0.55" stop-color="#0D1526"/><stop offset="1" stop-color="#0A101C"/></linearGradient>
+    <linearGradient id="og3-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FE8FF" stop-opacity="0.6"/><stop offset="0.5" stop-color="#334155" stop-opacity="0.25"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.55"/></linearGradient>
+    <filter id="og3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.6"/></filter>
+    <style>
+      @keyframes og3-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      .og3-f1 { animation: og3-float 9s ease-in-out infinite; }
+      .og3-f2 { animation: og3-float 9s ease-in-out infinite; animation-delay: -3s; }
+      .og3-f3 { animation: og3-float 9s ease-in-out infinite; animation-delay: -6s; }
+      @media (prefers-reduced-motion: reduce) { .og3-f1,.og3-f2,.og3-f3 { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og3-bg)"/>
+  <rect width="1200" height="630" fill="url(#og3-cyan)"/>
+  <rect width="1200" height="630" fill="url(#og3-violet)"/>
+  <g opacity="0.2" stroke="#3B4C6B" stroke-width="1">
+    <path d="M0 570 L1200 520"/><path d="M0 596 L1200 556"/><path d="M0 622 L1200 592"/>
+    <path d="M720 0 L820 630"/><path d="M880 0 L950 630"/><path d="M1030 0 L1070 630"/>
   </g>
-  <text x="88" y="556" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7681">github.com/balintayisaac</text>
-  <text x="1112" y="556" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7681">huggingface.co/isaacbalintay</text>
+  <text x="88" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#7C8CA6">ISAAC BALINTAY / LOCAL-FIRST AI</text>
+  <text x="1112" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#7C8CA6">PORTFOLIO / 2026</text>
+  <text x="88" y="270" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="94" font-weight="650" letter-spacing="-4.5" fill="url(#og3-ink)" filter="url(#og3-shadow)">Small models.</text>
+  <text x="88" y="368" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="94" font-weight="650" letter-spacing="-4.5" fill="url(#og3-ink)" filter="url(#og3-shadow)">Real work.</text>
+  <text x="90" y="426" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#A9B5CB">Local-first AI systems on an 8 GB CPU-only laptop.</text>
+  <line x1="88" y1="466" x2="1112" y2="466" stroke="#223048" stroke-width="1"/>
+  <text x="88" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.6" fill="#DCE5F7">SYNTARA / REWINDLLM / MUSANG</text>
+  <text x="88" y="560" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7F99">github.com/balintayisaac</text>
+  <text x="1112" y="560" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7F99">huggingface.co/isaacbalintay</text>
+  <g class="og3-f1" filter="url(#og3-shadow)">
+    <g transform="translate(760 172) rotate(-3)">
+      <rect width="370" height="92" rx="20" fill="url(#og3-glass)" stroke="url(#og3-edge)" stroke-width="2"/>
+      <rect x="4" y="4" width="362" height="38" rx="16" fill="#FFFFFF" opacity="0.05"/>
+      <rect x="20" y="20" width="52" height="52" rx="14" fill="#0A1220" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.5"/>
+      <path d="M38 36H56V48H38V62H54" fill="none" stroke="url(#og3-ink)" stroke-width="6" stroke-linejoin="miter"/>
+      <rect x="52" y="58" width="9" height="9" rx="2" fill="#F2A93B"/>
+      <text x="92" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8" fill="#7C8CA6">SYNTARA</text>
+      <text x="92" y="66" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600" fill="#EDEFF2">98.4% strict · n=64</text>
+    </g>
+  </g>
+  <g class="og3-f2" filter="url(#og3-shadow)">
+    <g transform="translate(820 288) rotate(2)">
+      <rect width="370" height="92" rx="20" fill="url(#og3-glass)" stroke="url(#og3-edge)" stroke-width="2"/>
+      <rect x="4" y="4" width="362" height="38" rx="16" fill="#FFFFFF" opacity="0.05"/>
+      <rect x="20" y="20" width="52" height="52" rx="14" fill="#0E0E24" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
+      <path d="M52 34 L36 46 L52 58 M64 34 L48 46 L64 58" fill="none" stroke="#A5B4FC" stroke-width="5" stroke-linejoin="miter"/>
+      <rect x="24" y="58" width="8" height="8" rx="2" fill="#F2A93B"/>
+      <text x="92" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8" fill="#7C8CA6">REWINDLLM</text>
+      <text x="92" y="66" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600" fill="#EDEFF2">0.07 ms KV rewind</text>
+    </g>
+  </g>
+  <g class="og3-f3" filter="url(#og3-shadow)">
+    <g transform="translate(790 404) rotate(-1.5)">
+      <rect width="300" height="82" rx="18" fill="url(#og3-glass)" stroke="url(#og3-edge)" stroke-width="2"/>
+      <rect x="4" y="4" width="292" height="34" rx="14" fill="#FFFFFF" opacity="0.05"/>
+      <path d="M36 58V38l14 12 14-12v20" fill="none" stroke="#EDEFF2" stroke-width="5" stroke-linejoin="miter"/>
+      <rect x="24" y="54" width="8" height="8" rx="2" fill="#F2A93B"/>
+      <text x="88" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8" fill="#7C8CA6">MUSANG</text>
+      <text x="88" y="60" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600" fill="#EDEFF2">open-model research</text>
+    </g>
+  </g>
 </svg>

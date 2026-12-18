@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Isaac Balintay">
-  <rect width="64" height="64" fill="#0A0C10"/>
-  <path d="M22 16H46V30H22V48H44" fill="none" stroke="#EDEFF2" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
-  <rect x="42" y="42" width="8" height="8" fill="#F2A93B"/>
+  <defs>
+    <linearGradient id="fv3-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16213A"/><stop offset="1" stop-color="#060910"/></linearGradient>
+    <linearGradient id="fv3-ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#9FB2D4"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#fv3-bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M22 16H46V30H22V48H44" fill="none" stroke="#1B2A44" stroke-width="7" stroke-linejoin="miter" transform="translate(2,2)"/>
+  <path d="M22 16H46V30H22V48H44" fill="none" stroke="url(#fv3-ink)" stroke-width="7" stroke-linejoin="miter"/>
+  <rect x="42" y="42" width="8" height="8" rx="1.5" fill="#F2A93B"/>
 </svg>

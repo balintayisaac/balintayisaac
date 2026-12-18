@@ -1,19 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="musang-mark-title musang-mark-desc">
-  <title id="musang-mark-title">Musang</title>
-  <desc id="musang-mark-desc">A geometric M on a dark plate, with two small cyan eyes and an amber square — a quiet civet mask for the Musang project.</desc>
-  <style>
-    @keyframes ms-blink { 0%, 92%, 100% { opacity: 1; } 95% { opacity: 0.35; } }
-    @keyframes ms-pulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
-    .ms-eyes { animation: ms-blink 7s ease-in-out infinite; }
-    .ms-dot { animation: ms-pulse 5s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) { .ms-eyes, .ms-dot { animation: none; } }
-  </style>
-  <rect width="256" height="256" fill="#0A0C10"/>
-  <circle cx="128" cy="128" r="96" fill="none" stroke="#22262E" stroke-width="1"/>
-  <path d="M66 176V86l62 54 62-54v90" fill="none" stroke="#EDEFF2" stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter"/>
-  <g class="ms-eyes" fill="#22D3EE">
-    <rect x="94" y="110" width="12" height="12"/>
-    <rect x="150" y="110" width="12" height="12"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="ms3-title ms3-desc">
+  <title id="ms3-title">Musang — 3D mark</title>
+  <desc id="ms3-desc">A 3D glass tile with an extruded geometric M civet mask, glowing cyan eyes, and an amber cube.</desc>
+  <defs>
+    <linearGradient id="ms3-plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#122436"/><stop offset="0.5" stop-color="#0A111C"/><stop offset="1" stop-color="#05090E"/></linearGradient>
+    <linearGradient id="ms3-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FF3E8" stop-opacity="0.65"/><stop offset="0.5" stop-color="#334155" stop-opacity="0.3"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0.5"/></linearGradient>
+    <linearGradient id="ms3-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#D7E7E8"/><stop offset="1" stop-color="#7BA3AD"/></linearGradient>
+    <linearGradient id="ms3-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3AB"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+    <radialGradient id="ms3-glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#34D399" stop-opacity="0.22"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+    <filter id="ms3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.65"/></filter>
+    <style>
+      @keyframes ms3-blink { 0%,92%,100% { opacity: 1; } 95% { opacity: 0.25; } }
+      @keyframes ms3-pulse { 0%,100% { opacity: 0.7; } 50% { opacity: 1; } }
+      .ms3-eyes { animation: ms3-blink 7s ease-in-out infinite; }
+      .ms3-dot { animation: ms3-pulse 5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .ms3-eyes,.ms3-dot { animation: none; } }
+    </style>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#ms3-plate)"/>
+  <rect x="2" y="2" width="252" height="252" rx="50" fill="none" stroke="url(#ms3-edge)" stroke-width="3"/>
+  <rect x="14" y="14" width="228" height="70" rx="38" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="128" cy="128" r="102" fill="url(#ms3-glow)"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#274052" stroke-width="1.5"/>
+  <g filter="url(#ms3-shadow)">
+    <path d="M66 178V88l62 54 62-54v90" fill="none" stroke="#16323A" stroke-width="22" stroke-linejoin="miter" transform="translate(7,8)"/>
+    <path d="M66 178V88l62 54 62-54v90" fill="none" stroke="url(#ms3-m)" stroke-width="20" stroke-linejoin="miter"/>
+    <g class="ms3-eyes">
+      <rect x="92" y="112" width="14" height="14" rx="2" fill="#22D3EE"/>
+      <rect x="150" y="112" width="14" height="14" rx="2" fill="#22D3EE"/>
+      <rect x="95" y="115" width="5" height="4" fill="#E6FDFF" opacity="0.8"/>
+      <rect x="153" y="115" width="5" height="4" fill="#E6FDFF" opacity="0.8"/>
+    </g>
+    <rect class="ms3-dot" x="180" y="168" width="16" height="16" rx="3" fill="url(#ms3-amber)"/>
   </g>
-  <rect class="ms-dot" x="182" y="170" width="14" height="14" fill="#F2A93B"/>
 </svg>

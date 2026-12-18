@@ -1,24 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="ib-banner-title ib-banner-desc">
-  <title id="ib-banner-title">Isaac Balintay — building small AI models that run locally</title>
-  <desc id="ib-banner-desc">A typographic banner on a dark plate: a small IB monogram, the name Isaac Balintay, the line “Building small AI models that run locally.”, and the projects syntara, rewindllm, with an amber availability dot.</desc>
-  <style>
-    @keyframes ib-breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @keyframes ib-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
-    .ib-pulse { animation: ib-breathe 4.5s ease-in-out infinite; }
-    .ib-mark { animation: ib-float 8s ease-in-out infinite; transform-origin: 104px 88px; }
-    @media (prefers-reduced-motion: reduce) { .ib-pulse, .ib-mark { animation: none; } }
-  </style>
-  <rect width="1200" height="300" fill="#0A0C10"/>
-  <g class="ib-mark">
-    <rect x="72" y="56" width="64" height="64" fill="none" stroke="#22262E" stroke-width="2"/>
-    <text x="104" y="101" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="600" letter-spacing="-1" fill="#EDEFF2">IB</text>
-    <rect x="124" y="108" width="8" height="8" fill="#F2A93B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="b3-title b3-desc">
+  <title id="b3-title">Isaac Balintay — 3D banner</title>
+  <desc id="b3-desc">A dark 3D glass banner with a beveled IB monogram, the name Isaac Balintay, and three floating glass cards for Syntara, RewindLLM and Musang.</desc>
+  <defs>
+    <linearGradient id="b3-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/><stop offset="0.55" stop-color="#0A1120"/><stop offset="1" stop-color="#070B14"/>
+    </linearGradient>
+    <radialGradient id="b3-glow-a" cx="0.86" cy="0.2" r="0.48"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.24"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b3-glow-b" cx="0.1" cy="0.9" r="0.42"><stop offset="0" stop-color="#818CF8" stop-opacity="0.2"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="b3-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2740"/><stop offset="0.5" stop-color="#0D1526"/><stop offset="1" stop-color="#0A101C"/>
+    </linearGradient>
+    <linearGradient id="b3-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9FE8FF" stop-opacity="0.55"/><stop offset="0.45" stop-color="#334155" stop-opacity="0.25"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="b3-ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#E7ECF6"/><stop offset="1" stop-color="#9FAECC"/>
+    </linearGradient>
+    <linearGradient id="b3-cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="b3-violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="b3-amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE0A3"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+    <filter id="b3-shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.55"/></filter>
+    <filter id="b3-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+    <style>
+      @keyframes b3-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      @keyframes b3-dot { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .b3-f1 { animation: b3-float 9s ease-in-out infinite; }
+      .b3-f2 { animation: b3-float 9s ease-in-out infinite; animation-delay: -3s; }
+      .b3-f3 { animation: b3-float 9s ease-in-out infinite; animation-delay: -6s; }
+      .b3-dot { animation: b3-dot 4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .b3-f1,.b3-f2,.b3-f3,.b3-dot { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#b3-bg)"/>
+  <rect width="1200" height="300" fill="url(#b3-glow-a)"/>
+  <rect width="1200" height="300" fill="url(#b3-glow-b)"/>
+  <g opacity="0.22" stroke="#3B4C6B" stroke-width="1">
+    <path d="M0 252 L1200 222"/><path d="M0 276 L1200 250"/><path d="M0 298 L1200 276"/>
+    <path d="M790 0 L860 300"/><path d="M900 0 L950 300"/><path d="M1020 0 L1050 300"/>
   </g>
-  <text x="156" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2" fill="#6F7681">ISAAC BALINTAY / PHILIPPINES</text>
-  <text x="1128" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2" fill="#6F7681">PORTFOLIO / 2026</text>
-  <text x="72" y="170" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="68" font-weight="600" letter-spacing="-2" fill="#EDEFF2">Isaac Balintay</text>
-  <text x="74" y="214" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" fill="#9AA0AA">Building small AI models that run locally.</text>
-  <line x1="72" y1="242" x2="1128" y2="242" stroke="#22262E" stroke-width="1"/>
-  <text x="72" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7681">local-first / 8 GB laptop / CPU-only / measured honestly</text>
-  <text x="1128" y="270" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#9AA0AA">syntara / rewindllm / <tspan fill="#F2A93B" class="ib-pulse">●</tspan> open to remote work</text>
+  <g filter="url(#b3-shadow)">
+    <rect x="64" y="52" width="78" height="78" rx="20" fill="url(#b3-glass)" stroke="url(#b3-edge)" stroke-width="2"/>
+    <rect x="70" y="58" width="66" height="30" rx="14" fill="#FFFFFF" opacity="0.06"/>
+    <text x="103" y="105" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="700" letter-spacing="-1.5" fill="url(#b3-ink)">IB</text>
+    <rect x="126" y="112" width="10" height="10" rx="2" fill="url(#b3-amber)"/>
+  </g>
+  <text x="166" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.4" fill="#7C8CA6">ISAAC BALINTAY / LOCAL-FIRST AI</text>
+  <text x="1128" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.4" fill="#7C8CA6">PORTFOLIO / 2026</text>
+  <text x="64" y="170" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="66" font-weight="650" letter-spacing="-2.6" fill="url(#b3-ink)" filter="url(#b3-shadow)">Isaac Balintay</text>
+  <text x="66" y="211" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#A9B5CB">Building small AI models that run locally.</text>
+  <line x1="64" y1="240" x2="1136" y2="240" stroke="#223048" stroke-width="1"/>
+  <text x="64" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6F7F99">3D GLASS / SYNTARA · REWINDLLM · MUSANG</text>
+  <text x="1136" y="268" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A9B5CB">open to remote work <tspan fill="#F2A93B" class="b3-dot">●</tspan></text>
+
+  <g class="b3-f1" filter="url(#b3-shadow)">
+    <g transform="translate(824 48) rotate(-4)">
+      <rect width="196" height="62" rx="14" fill="url(#b3-glass)" stroke="url(#b3-edge)" stroke-width="1.4"/>
+      <rect x="2" y="2" width="192" height="26" rx="12" fill="#FFFFFF" opacity="0.05"/>
+      <rect x="14" y="13" width="36" height="36" rx="10" fill="#0A1220" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <path d="M26 23H38V31H26V41H36" fill="none" stroke="#EDEFF2" stroke-width="4" stroke-linejoin="miter"/>
+      <rect x="13" y="43" width="6" height="6" fill="#F2A93B"/>
+      <text x="62" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#7C8CA6">SYNTARA</text>
+      <text x="62" y="46" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDEFF2">98.4% strict · n=64</text>
+    </g>
+  </g>
+  <g class="b3-f2" filter="url(#b3-shadow)">
+    <g transform="translate(910 120) rotate(2.5)">
+      <rect width="214" height="62" rx="14" fill="url(#b3-glass)" stroke="url(#b3-edge)" stroke-width="1.4"/>
+      <rect x="2" y="2" width="210" height="26" rx="12" fill="#FFFFFF" opacity="0.05"/>
+      <rect x="14" y="13" width="36" height="36" rx="10" fill="#0E0E24" stroke="#818CF8" stroke-opacity="0.5"/>
+      <path d="M37 22 L26 31 L37 40 M45 22 L34 31 L45 40" fill="none" stroke="#A5B4FC" stroke-width="4" stroke-linejoin="miter"/>
+      <text x="62" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#7C8CA6">REWINDLLM</text>
+      <text x="62" y="46" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDEFF2">0.07 ms KV rewind</text>
+    </g>
+  </g>
+  <g class="b3-f3" filter="url(#b3-shadow)">
+    <g transform="translate(846 192) rotate(-1.5)">
+      <rect width="170" height="54" rx="13" fill="url(#b3-glass)" stroke="url(#b3-edge)" stroke-width="1.4"/>
+      <rect x="2" y="2" width="166" height="22" rx="11" fill="#FFFFFF" opacity="0.05"/>
+      <path d="M25 33V21l9 8 9-8v12" fill="none" stroke="#EDEFF2" stroke-width="3.4" stroke-linejoin="miter"/>
+      <rect x="17" y="34" width="5" height="5" fill="#F2A93B"/>
+      <text x="52" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#7C8CA6">MUSANG</text>
+      <text x="52" y="40" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDEFF2">open-model research</text>
+    </g>
+  </g>
 </svg>
