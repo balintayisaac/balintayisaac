@@ -4,13 +4,19 @@ I build AI systems that run on modest hardware. Most local-LLM tooling assumes a
 
 ## Current work
 
-**[FlashMini](https://github.com/balintayisaac/flashmini)** — a terminal coding assistant for Linux that runs a small quantized model (1.5B–4B parameters) entirely on-device. The design covers llama.cpp inference, tree-sitter code analysis, hybrid keyword/vector retrieval over the codebase, a SQLite-backed memory system, and one non-negotiable rule: the agent may not report a fix as working until tests and linters pass. It is in active development, built and dogfooded on the machine it targets.
+**Syntara** — a local-first agentic coding system for an 8 GB CPU-only laptop. One resident model (currently the `Spark-X2.6-4B` Q4_K_M base control), a fail-closed Bubblewrap sandbox with a minimal read-only allowlist, an external verifier that alone may certify a task done, and frozen evaluation suites whose numbers can only come from validated result artifacts.
+
+- Pre-release: harness and frozen suites are built; no fine-tuned adapter or model weights are published yet.
+- Measured base control on the frozen strict tool-call suite (n=64): **strict tool+value 63/64 = 98.4%** (Wilson 95% CI 91.7%–99.7%), **schema adherence 64/64 = 100.0%**.
+- Design rule: no claim without a command output, commit hash, or pinned artifact behind it.
+
+**RewindLLM** — inspect per-token logprobs, logits and Shannon entropy of local LLMs, rewind the KV cache in ~0.07 ms, and fork any token into an independent branch. A llama.cpp logprobs viewer and KV-cache inspector.
 
 ## How I work
 
-- Local-first. Software that runs offline and keeps your data on your machine.
-- Small, testable components over frameworks.
-- Honest measurement. If a claim can't be verified by running a command, it doesn't ship.
+- **Local-first.** Software that runs offline and keeps your data on your machine.
+- **Small, testable components** over frameworks.
+- **Honest measurement.** If a claim can't be verified by running a command, it doesn't ship.
 
 ## Stack
 
