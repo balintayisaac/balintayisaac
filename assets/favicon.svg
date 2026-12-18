@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Isaac Balintay">
+  <rect width="64" height="64" fill="#0A0C10"/>
+  <path d="M22 16H46V30H22V48H44" fill="none" stroke="#EDEFF2" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <rect x="42" y="42" width="8" height="8" fill="#F2A93B"/>
+</svg>

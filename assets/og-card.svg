@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title og-desc">
+  <title id="og-title">Isaac Balintay — small models, real work</title>
+  <desc id="og-desc">Social card on a dark plate: Small models. Real work. Building local-first AI systems on an 8 GB CPU-only laptop. Syntara, RewindLLM, Musang.</desc>
+  <rect width="1200" height="630" fill="#0A0C10"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#22262E" stroke-width="1"/>
+  <text x="88" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#6F7681">ISAAC BALINTAY / PHILIPPINES</text>
+  <text x="1112" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.4" fill="#6F7681">LOCAL-FIRST AI / 2026</text>
+  <text x="88" y="268" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="600" letter-spacing="-4" fill="#EDEFF2">Small models.</text>
+  <text x="88" y="366" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="600" letter-spacing="-4" fill="#EDEFF2">Real work.</text>
+  <text x="90" y="424" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" fill="#9AA0AA">Local-first AI systems on an 8 GB CPU-only laptop.</text>
+  <line x1="88" y1="468" x2="1112" y2="468" stroke="#22262E" stroke-width="1"/>
+  <text x="88" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.6" fill="#EDEFF2">SYNTARA / REWINDLLM / MUSANG</text>
+  <g transform="translate(928,170)">
+    <rect x="-8" y="-8" width="176" height="176" fill="none" stroke="#22262E"/>
+    <path d="M52 36H116V72H52V118H106" fill="none" stroke="#EDEFF2" stroke-width="17" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <rect x="98" y="108" width="17" height="17" fill="#F2A93B"/>
+  </g>
+  <text x="88" y="556" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7681">github.com/balintayisaac</text>
+  <text x="1112" y="556" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#6F7681">huggingface.co/isaacbalintay</text>
+</svg>

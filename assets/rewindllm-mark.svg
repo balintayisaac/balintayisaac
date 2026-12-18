@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="rewind-mark-title rewind-mark-desc">
+  <title id="rewind-mark-title">RewindLLM</title>
+  <desc id="rewind-mark-desc">Two left-pointing chevrons on a dark plate — a rewind glyph — with a small amber square marking the pause point.</desc>
+  <style>
+    @keyframes rw-slide { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-4px); } }
+    .rw-a { animation: rw-slide 6s ease-in-out infinite; }
+    .rw-b { animation: rw-slide 6s ease-in-out infinite; animation-delay: -0.8s; }
+    @media (prefers-reduced-motion: reduce) { .rw-a, .rw-b { animation: none; } }
+  </style>
+  <rect width="256" height="256" fill="#0A0C10"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#22262E" stroke-width="1"/>
+  <path class="rw-a" d="M164 84 L108 128 L164 172" fill="none" stroke="#EDEFF2" stroke-width="22" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path class="rw-b" d="M204 84 L148 128 L204 172" fill="none" stroke="#818CF8" stroke-width="22" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <rect x="78" y="170" width="14" height="14" fill="#F2A93B"/>
+</svg>

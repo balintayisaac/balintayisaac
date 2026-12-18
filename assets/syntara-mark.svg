@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="syntara-mark-title syntara-mark-desc">
+  <title id="syntara-mark-title">Syntara</title>
+  <desc id="syntara-mark-desc">A single struck S in ink on a square plate. Three notches divide its middle bar into a measured rule; a solid amber square ends the stroke. The verifier is the only full stop.</desc>
+  <style>
+    @keyframes st-glow { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    .st-stop { animation: st-glow 4.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .st-stop { animation: none; } }
+  </style>
+  <rect width="256" height="256" fill="#0A0C10"/>
+  <path d="M92 68H180V120H92V188H168" fill="none" stroke="#EDEFF2" stroke-width="26" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <g fill="#0A0C10">
+    <rect x="106" y="107" width="10" height="26"/>
+    <rect x="126" y="107" width="10" height="26"/>
+    <rect x="146" y="107" width="10" height="26"/>
+  </g>
+  <rect class="st-stop" x="167" y="175" width="26" height="26" fill="#F2A93B"/>
+</svg>

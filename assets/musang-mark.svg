@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="musang-mark-title musang-mark-desc">
+  <title id="musang-mark-title">Musang</title>
+  <desc id="musang-mark-desc">A geometric M on a dark plate, with two small cyan eyes and an amber square — a quiet civet mask for the Musang project.</desc>
+  <style>
+    @keyframes ms-blink { 0%, 92%, 100% { opacity: 1; } 95% { opacity: 0.35; } }
+    @keyframes ms-pulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+    .ms-eyes { animation: ms-blink 7s ease-in-out infinite; }
+    .ms-dot { animation: ms-pulse 5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .ms-eyes, .ms-dot { animation: none; } }
+  </style>
+  <rect width="256" height="256" fill="#0A0C10"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#22262E" stroke-width="1"/>
+  <path d="M66 176V86l62 54 62-54v90" fill="none" stroke="#EDEFF2" stroke-width="20" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <g class="ms-eyes" fill="#22D3EE">
+    <rect x="94" y="110" width="12" height="12"/>
+    <rect x="150" y="110" width="12" height="12"/>
+  </g>
+  <rect class="ms-dot" x="182" y="170" width="14" height="14" fill="#F2A93B"/>
+</svg>
