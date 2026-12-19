@@ -2,9 +2,9 @@
   <a href="https://balintayisaac.github.io/balintayisaac/"><img src="assets/banner.svg" width="100%" alt="Isaac Balintay — local-first AI on an 8 GB CPU-only laptop. Syntara, RewindLLM, Musang."></a>
 </div>
 
-I build local-first AI systems for hardware people already own. The test machine is a 7.6 GB, four-thread laptop with no GPU; the rule for every project is that it has to run there, offline where it matters, with its numbers traceable to a result artifact.
+I build local-first AI systems for hardware people already own. The test machine is a 7.6 GB, four-thread laptop with no GPU; the rule for every project is that it has to run there, offline where it matters, with its numbers traceable to a result artifact. I'm based in the Philippines (UTC+8) and open to remote work and collaborations.
 
-I'm based in the Philippines and open to remote work and collaborations.
+**Good fits:** local inference and llama.cpp tooling · agent runtimes, sandboxes and verifiers · reproducible evals and benchmark harnesses · small-model data and training pipelines.
 
 **[Portfolio](https://balintayisaac.github.io/balintayisaac/)** · **[Hugging Face](https://huggingface.co/isaacbalintay)** · **[Email](mailto:isaacbalintay@tutamail.com)**
 
@@ -42,7 +42,7 @@ Every published number traces to a frozen suite, a seed and a saved result artif
 
 ## Portfolio
 
-[balintayisaac.github.io/balintayisaac](https://balintayisaac.github.io/balintayisaac/) is a single static HTML file with self-hosted fonts, no trackers and no CDNs. It carries the system diagrams, the measured record and the provenance.
+[balintayisaac.github.io/balintayisaac](https://balintayisaac.github.io/balintayisaac/) is a single static HTML file with self-hosted fonts, no trackers and no CDNs. It carries the system diagrams, the measured record, the provenance, and a print / save-as-PDF layout.
 
 ---
 

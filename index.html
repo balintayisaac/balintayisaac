@@ -7,7 +7,13 @@
   <meta name="description" content="Isaac Balintay builds local-first AI systems for an 8 GB CPU-only laptop: Syntara, RewindLLM and Musang. Frozen suites, measured numbers, and the caveats attached.">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#E8EAE4">
+  <meta name="author" content="Isaac Balintay">
+  <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://balintayisaac.github.io/balintayisaac/">
+  <link rel="me" href="https://github.com/balintayisaac">
+  <link rel="me" href="https://huggingface.co/isaacbalintay">
+  <meta property="og:site_name" content="Isaac Balintay">
+  <meta property="og:locale" content="en_PH">
   <meta property="og:title" content="Isaac Balintay — Small models. Real work.">
   <meta property="og:description" content="Local-first AI systems for an 8 GB CPU-only laptop: Syntara, RewindLLM, Musang. Base control: 63/64 strict tool-call, n=64.">
   <meta property="og:type" content="website">
@@ -17,6 +23,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Printed card reading “Small models. Real work.” with an index of Syntara, RewindLLM and Musang and a proof strip for 63 of 64 strict tool-call tasks.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Isaac Balintay — Small models. Real work.">
+  <meta name="twitter:description" content="Local-first AI systems for an 8 GB CPU-only laptop: Syntara, RewindLLM, Musang. Base control: 63/64 strict tool-call, n=64.">
   <meta name="twitter:image" content="https://balintayisaac.github.io/balintayisaac/assets/og-card.png">
   <meta name="twitter:image:alt" content="Printed card reading “Small models. Real work.” with an index of Syntara, RewindLLM and Musang and a proof strip for 63 of 64 strict tool-call tasks.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -24,7 +32,7 @@
   <link rel="preload" href="assets/fonts/petrona-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/petrona-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/spline-sans-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script>document.documentElement.className += " js";</script>
+  <script>document.documentElement.className += " js"; if ("IntersectionObserver" in window && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) document.documentElement.className += " js-ready";</script>
   <style>
     @font-face {
       font-family: "Bricolage Grotesque";
@@ -78,6 +86,7 @@
     * { box-sizing: border-box; }
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 88px;
       caret-color: var(--orange);
       scrollbar-width: thin;
       scrollbar-color: var(--ink-2) var(--paper);
@@ -156,7 +165,17 @@
     .nowrap { white-space: nowrap; }
 
     /* —— masthead —— */
-    .masthead { border-bottom: 1px solid var(--rule); background: var(--paper); }
+    .masthead { position: sticky; top: 0; z-index: 60; border-bottom: 1px solid var(--rule); background: var(--paper); }
+    .scroll-progress {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 2px;
+      z-index: 120;
+      background: var(--orange);
+      transform: scaleX(0);
+      transform-origin: 0 50%;
+      pointer-events: none;
+    }
     .masthead .wrap {
       display: flex;
       align-items: center;
@@ -195,6 +214,7 @@
       border-bottom: 1px solid transparent;
     }
     .nav a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+    .nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--orange); }
     .nav a:focus-visible { outline-offset: 2px; }
 
     /* —— hero —— */
@@ -242,6 +262,32 @@
       line-height: 1;
       text-decoration: none;
       transition: background-color 160ms ease, color 160ms ease;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 22px;
+      margin-top: clamp(24px, 3vw, 34px);
+    }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 22px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.4;
+      letter-spacing: 0.055em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+    .availability::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      flex: none;
+      background: var(--orange);
     }
     .btn-ink:hover { background: var(--orange); color: var(--ink); border-color: var(--ink); }
     .link-plain {
@@ -333,6 +379,17 @@
     .rig-box p { margin-top: 4px; font-size: 13.5px; line-height: 1.38; }
     .rig-verify { background: var(--orange); }
     .rig-verify .node-label { color: var(--ink); }
+    .hero-figure { margin: 0; perspective: 1400px; }
+    .hero-figure .plate {
+      transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+      transform-style: preserve-3d;
+      box-shadow: 0 28px 48px -38px rgba(18, 20, 22, 0.55);
+      transition: transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 200ms ease;
+    }
+    .hero-figure.is-tilting .plate {
+      transition-duration: 70ms;
+      box-shadow: 0 36px 58px -38px rgba(18, 20, 22, 0.6);
+    }
     .hero-figure figcaption {
       margin-top: 10px;
       max-width: 50ch;
@@ -510,7 +567,14 @@
       margin: 3px auto 14px;
     }
     .waffle span { aspect-ratio: 1; background: var(--ink); }
-    .waffle span.miss { background: var(--orange); }
+    .waffle span.miss { background: var(--orange); outline: 2px solid var(--ink); outline-offset: 2px; }
+    .waffle-armed span {
+      opacity: 0;
+      transform: scale(0.55);
+      transition: opacity 360ms cubic-bezier(0.16, 1, 0.3, 1), transform 360ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: calc(var(--i, 0) * 11ms);
+    }
+    .waffle-armed.in-view span { opacity: 1; transform: none; }
     .waffle-legend {
       display: flex;
       flex-wrap: wrap;
@@ -896,6 +960,114 @@
     }
     .colophon .mono { font-family: var(--mono); font-size: 12px; letter-spacing: 0.01em; }
     .colophon p { max-width: 68ch; justify-self: end; text-align: right; }
+    .colophon a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .colophon a:hover { color: var(--ink); }
+
+    /* —— interaction polish —— */
+    .js-ready .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 620ms cubic-bezier(0.16, 1, 0.3, 1), transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .js-ready .reveal.in-view { opacity: 1; transform: none; }
+    .js-ready .entry.reveal:nth-of-type(2) { transition-delay: 60ms; }
+    .js-ready .entry.reveal:nth-of-type(3) { transition-delay: 120ms; }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 14px;
+      border: 1.5px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      padding: 8px 10px;
+      font-family: var(--mono);
+      font-weight: 600;
+      font-size: 11.5px;
+      line-height: 1.2;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+    .copy-btn:hover, .copy-btn:focus-visible { background: var(--ink); color: var(--paper); }
+    .copy-btn[data-copied="true"] { background: var(--orange); color: var(--ink); border-color: var(--ink); }
+    .copy-btn svg { width: 12px; height: 12px; flex: none; }
+
+    .method-pull {
+      margin-top: 24px;
+      max-width: 15ch;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(1.7rem, 2.65vw, 2.2rem);
+      line-height: 1.16;
+      color: var(--ink);
+    }
+    .method-pull::before { content: "“"; color: var(--orange); }
+    .method-pull::after { content: "”"; color: var(--orange); }
+    .method-lead-note {
+      margin-top: 12px;
+      max-width: 30ch;
+      font-size: 14.5px;
+      line-height: 1.45;
+      color: var(--ink-2);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: clamp(28px, 5vw, 68px);
+      align-items: start;
+    }
+    .contact-fit {
+      border-top: 1.5px solid var(--ink);
+      padding-top: 14px;
+    }
+    .contact-fit .k {
+      font-family: var(--sans);
+      font-weight: 650;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .contact-fit ul {
+      display: grid;
+      gap: 9px;
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+    .contact-fit li { padding-bottom: 9px; border-bottom: 1px solid rgba(18, 20, 22, 0.28); }
+    .contact-fit li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .contact-fit-note {
+      margin-top: 14px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 0;
+      background: none;
+      padding: 0;
+      color: inherit;
+      font: inherit;
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    .print-btn:hover { text-decoration-thickness: 3px; }
+    .print-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    .contact-links li { display: flex; align-items: center; }
 
     @media (prefers-reduced-motion: no-preference) {
       .hero h1 .line-a { animation: register-a 620ms cubic-bezier(0.16, 1, 0.3, 1) both; }
@@ -912,6 +1084,35 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js-ready .reveal { opacity: 1; transform: none; }
+      .waffle-armed span { opacity: 1; transform: none; }
+    }
+
+    @media print {
+      html { scroll-behavior: auto; }
+      body { background: #fff; color: #000; font-size: 11pt; line-height: 1.42; }
+      body::before, .masthead, .scroll-progress, .skip-link, .hero-actions, .availability, .contact-links, .colophon .mono { display: none !important; }
+      .wrap { max-width: 180mm; padding: 0; }
+      .hero { padding-top: 0; }
+      .hero-grid, .entry, .evidence-grid, .method-grid, .contact-grid { display: block; }
+      .hero-figure, .entry-fig { max-width: 120mm; margin-top: 8mm; }
+      .hero-figure .plate { transform: none; box-shadow: none; }
+      .plate, .entry, .method-block, .evidence-grid, .provenance { break-inside: avoid; }
+      .band-dark, .band-orange { background: #fff !important; color: #000 !important; border: 1px solid #000; }
+      .band-dark .sec-head, .band-dark .sec-deck, .band-dark .plot-note, .band-dark .plot-label strong, .band-dark .plot-label span, .band-dark .plot-value, .band-dark .plot-value small, .band-dark .plot-axis, .band-dark .axis-cap, .band-dark .evidence-notes p, .band-dark .evidence-notes strong { color: #000 !important; border-color: #000 !important; }
+      .plot-row { border-color: #000 !important; }
+      .provenance { border-color: #000; }
+      .plot-track::before { display: none; }
+      .copy-btn, .print-btn { display: none !important; }
+      a { color: #000; text-decoration: none; }
+      .hero h1 { font-size: 44pt; }
+      .sec-head h2, .method-grid h2 { font-size: 26pt; }
+      .entry h3 { font-size: 22pt; }
+      .contact h2 { font-size: 22pt; }
+      .contact-mail { font-size: 24pt; }
+      .section { padding-block: 8mm; }
+      .js-ready .reveal { opacity: 1 !important; transform: none !important; }
+      .waffle-armed span { opacity: 1 !important; transform: none !important; }
     }
 
     @media (max-width: 1040px) {
@@ -930,7 +1131,9 @@
       .entry { grid-template-columns: 1fr; gap: 24px; }
       .entry-fig { max-width: 480px; }
       .evidence-grid { grid-template-columns: 1fr; }
+      .contact-fit { order: 2; }
       .method-grid { grid-template-columns: 1fr; gap: 24px; }
+      .contact-grid { grid-template-columns: 1fr; }
       .method-block:nth-child(2), .method-block:nth-child(3) { padding-left: 0; }
       .colophon .wrap { grid-template-columns: 1fr; }
       .colophon p { justify-self: start; text-align: left; }
@@ -955,14 +1158,40 @@
       .evidence-notes { grid-template-columns: 1fr; }
       .method-notes { grid-template-columns: 1fr; }
       .contact-links { gap: 10px 18px; }
+      .contact-fit ul { font-size: 15.5px; }
     }
     @media (max-width: 420px) {
       .waffle { gap: 4px; }
       .plot { --plot-cols: 1fr; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Isaac Balintay",
+    "url": "https://balintayisaac.github.io/balintayisaac/",
+    "jobTitle": "Local-first AI engineer",
+    "description": "Builds local-first AI systems for an 8 GB CPU-only laptop: Syntara, RewindLLM and Musang.",
+    "email": "mailto:isaacbalintay@tutamail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "PH" },
+    "sameAs": [
+      "https://github.com/balintayisaac",
+      "https://huggingface.co/isaacbalintay",
+      "https://github.com/balintayisaac/RewindLLM"
+    ],
+    "knowsAbout": [
+      "local inference",
+      "llama.cpp",
+      "agent sandboxing",
+      "reproducible evaluation",
+      "small language models"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="masthead">
@@ -995,9 +1224,10 @@
             </a>
             <a class="link-plain" href="mailto:isaacbalintay@tutamail.com">isaacbalintay@tutamail.com</a>
           </div>
+          <p class="availability">Open to remote work &amp; collaborations · Philippines (UTC+8)</p>
         </div>
 
-        <figure class="hero-figure" aria-labelledby="fig1-cap">
+        <figure class="hero-figure" aria-labelledby="fig1-cap" data-tilt>
           <div class="plate schematic">
             <div class="plate-head">
               <span class="fig-no">Fig. 1</span>
@@ -1060,7 +1290,7 @@
           <p class="sec-deck">Three projects with the same constraint: each one has to fit and run on a 7.6 GB laptop with no GPU.</p>
         </div>
 
-        <article class="entry" aria-labelledby="syntara-title">
+        <article class="entry reveal" aria-labelledby="syntara-title">
           <div class="entry-main">
             <div class="entry-head">
               <img class="mark" src="assets/syntara-mark.svg" width="82" height="82" alt="">
@@ -1106,7 +1336,7 @@
           </figure>
         </article>
 
-        <article class="entry" aria-labelledby="rewind-title">
+        <article class="entry reveal" aria-labelledby="rewind-title">
           <div class="entry-main">
             <div class="entry-head">
               <img class="mark" src="assets/rewindllm-mark.svg" width="82" height="82" alt="">
@@ -1194,7 +1424,7 @@
           </figure>
         </article>
 
-        <article class="entry" aria-labelledby="musang-title">
+        <article class="entry reveal" aria-labelledby="musang-title">
           <div class="entry-main">
             <div class="entry-head">
               <img class="mark" src="assets/musang-mark.svg" width="82" height="82" alt="">
@@ -1244,7 +1474,7 @@
           <p class="sec-deck">These are the benchmark numbers I publish here. Each one traces to a frozen suite, a seed and a validated result artifact.</p>
         </div>
 
-        <div class="evidence-grid">
+        <div class="evidence-grid reveal">
           <div>
             <div class="plot" role="group" aria-label="Wilson 95 percent confidence intervals for the frozen strict tool-call suite, zoomed to the 80 to 100 percent range">
               <div class="plot-axis" aria-hidden="true">
@@ -1284,7 +1514,7 @@
             <p class="plot-note">Dots are observed pass rates; bars are Wilson 95% confidence intervals. Select a row to read its provenance. Schema adherence is not the same thing as task accuracy.</p>
           </div>
 
-          <aside class="provenance" aria-label="Provenance of the selected result">
+          <aside class="provenance" aria-label="Provenance of the selected result" aria-live="polite">
             <div class="prov-head">Provenance <span>select a row</span></div>
             <div class="prov" data-prov="strict">
               <h3>Strict tool + argument value</h3>
@@ -1295,6 +1525,10 @@
                 <div><dt>Result</dt><dd>63 / 64 = 98.4% · Wilson 95% CI [91.7%, 99.7%]</dd></div>
                 <div><dt>Artifact</dt><dd><code>eval/results/tool_eval_spark-x2.6-4b-q4_k_m_20261216T121039670629Z.json</code></dd></div>
               </dl>
+              <button class="copy-btn" type="button" data-copy="eval/results/tool_eval_spark-x2.6-4b-q4_k_m_20261216T121039670629Z.json">
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><path d="M10 10h2V2H5v2"/></svg>
+                <span>Copy artifact path</span>
+              </button>
               <p class="prov-note">The tool name and every argument value had to match the task. One task missed.</p>
             </div>
             <div class="prov" data-prov="schema">
@@ -1306,6 +1540,10 @@
                 <div><dt>Result</dt><dd>64 / 64 = 100.0% · Wilson 95% CI [94.3%, 100.0%]</dd></div>
                 <div><dt>Artifact</dt><dd><code>eval/results/tool_eval_spark-x2.6-4b-q4_k_m_20261216T121039670629Z.json</code></dd></div>
               </dl>
+              <button class="copy-btn" type="button" data-copy="eval/results/tool_eval_spark-x2.6-4b-q4_k_m_20261216T121039670629Z.json">
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><path d="M10 10h2V2H5v2"/></svg>
+                <span>Copy artifact path</span>
+              </button>
               <p class="prov-note">The call used a valid tool name and valid argument schema, whether or not the values would solve the task.</p>
             </div>
           </aside>
@@ -1320,10 +1558,12 @@
 
     <section class="section" id="method" aria-labelledby="method-title">
       <div class="wrap method-grid">
-        <div>
+        <div class="method-lead">
           <h2 id="method-title">How I work</h2>
+          <p class="method-pull">Measure first. Then claim.</p>
+          <p class="method-lead-note">The numbers on this page are a record, not a sales pitch.</p>
         </div>
-        <div class="method-body">
+        <div class="method-body reveal">
           <div class="method-block">
             <h3>Runs offline first.</h3>
             <p>The test machine is a 7.6 GB, four-thread laptop with no GPU. A tool that needs a cloud account to be useful isn't local, and one that needs more memory than the machine has isn't finished.</p>
@@ -1346,54 +1586,225 @@
 
     <section class="band-orange" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact">
-        <h2 id="contact-title">Open to remote work and collaborations.</h2>
-        <p class="contact-sub">If it has to run on hardware people own, I'm interested. Email is the best way to reach me.</p>
-        <a class="contact-mail" href="mailto:isaacbalintay@tutamail.com">isaacbalintay@tutamail.com</a>
-        <ul class="contact-links">
-          <li><a href="https://github.com/balintayisaac" rel="noopener noreferrer">GitHub
-            <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
-          </a></li>
-          <li><a href="https://huggingface.co/isaacbalintay" rel="noopener noreferrer">Hugging Face
-            <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
-          </a></li>
-          <li><a href="https://github.com/balintayisaac/RewindLLM" rel="noopener noreferrer">RewindLLM repository
-            <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
-          </a></li>
-        </ul>
+        <div class="contact-grid reveal">
+          <div>
+            <h2 id="contact-title">Open to remote work and collaborations.</h2>
+            <p class="contact-sub">If it has to run on hardware people own, I'm interested. Email is the best way to reach me.</p>
+            <a class="contact-mail" href="mailto:isaacbalintay@tutamail.com?subject=Remote%20work%20%2F%20collaboration">isaacbalintay@tutamail.com</a>
+            <ul class="contact-links">
+              <li><a href="https://github.com/balintayisaac" rel="noopener noreferrer">GitHub
+                <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
+              </a></li>
+              <li><a href="https://huggingface.co/isaacbalintay" rel="noopener noreferrer">Hugging Face
+                <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
+              </a></li>
+              <li><a href="https://github.com/balintayisaac/RewindLLM" rel="noopener noreferrer">RewindLLM repository
+                <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg>
+              </a></li>
+              <li><button class="print-btn" type="button" data-print>
+                <svg class="ic" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3.5 5V2h7v3M3.5 10H2V5h10v5h-1.5M3.5 8h7v4h-7z"/></svg>
+                Print / save PDF
+              </button></li>
+            </ul>
+          </div>
+          <aside class="contact-fit" aria-labelledby="fit-title">
+            <p class="k" id="fit-title">Good fits</p>
+            <ul>
+              <li>Local inference &amp; llama.cpp tooling</li>
+              <li>Agent runtimes, sandboxes &amp; verifiers</li>
+              <li>Reproducible evals &amp; benchmark harnesses</li>
+              <li>Small-model data &amp; training pipelines</li>
+            </ul>
+            <p class="contact-fit-note">Philippines · UTC+8 · remote-friendly</p>
+          </aside>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="colophon">
     <div class="wrap">
-      <span class="mono">© 2026 Isaac Balintay · Philippines</span>
-      <p>One static HTML file. Fonts are served from this repository under the SIL Open Font License; there are no trackers, CDNs or analytics. Set in Bricolage Grotesque, Petrona and Spline Sans Mono.</p>
+      <span class="mono">© 2026 Isaac Balintay · Philippines · Edition 2026.12</span>
+      <p>One static HTML file. Fonts are served from this repository under the SIL Open Font License; there are no trackers, CDNs or analytics. Set in Bricolage Grotesque, Petrona and Spline Sans Mono. <a href="https://github.com/balintayisaac/balintayisaac" rel="noopener noreferrer">Source</a>.</p>
     </div>
   </footer>
 
   <script>
     (function () {
-      var rows = Array.prototype.slice.call(document.querySelectorAll(".plot-row"));
-      var panels = Array.prototype.slice.call(document.querySelectorAll(".prov"));
-      if (!rows.length || !panels.length) return;
+      var root = document.documentElement;
+      var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
-      function select(name) {
-        rows.forEach(function (row) {
-          row.setAttribute("aria-pressed", row.getAttribute("data-metric") === name ? "true" : "false");
+      // Reading progress line.
+      var progress = document.querySelector(".scroll-progress");
+      if (progress) {
+        var ticking = false;
+        var updateProgress = function () {
+          var max = root.scrollHeight - window.innerHeight;
+          var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+          progress.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+          ticking = false;
+        };
+        window.addEventListener("scroll", function () {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(updateProgress);
+          }
+        }, { passive: true });
+        window.addEventListener("resize", updateProgress);
+        updateProgress();
+      }
+
+      // Current section in the masthead.
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+      var sections = navLinks.map(function (link) {
+        return document.querySelector(link.getAttribute("href"));
+      }).filter(Boolean);
+      function setCurrent(id) {
+        navLinks.forEach(function (link) {
+          if (link.getAttribute("href") === "#" + id) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
         });
-        panels.forEach(function (panel) {
-          panel.hidden = panel.getAttribute("data-prov") !== name;
+      }
+      if ("IntersectionObserver" in window && sections.length) {
+        var navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) setCurrent(entry.target.id);
+          });
+        }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+        sections.forEach(function (section) { navObserver.observe(section); });
+      }
+
+      // Scroll reveal, with a no-JS/reduced-motion safety net.
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+      if (revealEls.length) {
+        if (reduceMotion || !("IntersectionObserver" in window)) {
+          revealEls.forEach(function (el) { el.classList.add("in-view"); });
+        } else {
+          var revealObserver = new IntersectionObserver(function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in-view");
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+          revealEls.forEach(function (el) { revealObserver.observe(el); });
+        }
+      }
+
+      // One by one: the 64-cell result grid registers on first view.
+      var waffle = document.querySelector(".waffle");
+      if (waffle && !reduceMotion && "IntersectionObserver" in window) {
+        Array.prototype.slice.call(waffle.children).forEach(function (cell, index) {
+          cell.style.setProperty("--i", index);
+        });
+        waffle.classList.add("waffle-armed");
+        var waffleObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              waffle.classList.add("in-view");
+              observer.disconnect();
+            }
+          });
+        }, { threshold: 0.35 });
+        waffleObserver.observe(waffle);
+      }
+
+      // A printed proof sheet lifted slightly under the pointer.
+      var heroFigure = document.querySelector("[data-tilt]");
+      var finePointer = !!(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
+      if (heroFigure && finePointer && !reduceMotion) {
+        var plate = heroFigure.querySelector(".plate");
+        heroFigure.addEventListener("pointermove", function (event) {
+          var rect = heroFigure.getBoundingClientRect();
+          var nx = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+          var ny = ((event.clientY - rect.top) / rect.height) * 2 - 1;
+          heroFigure.classList.add("is-tilting");
+          plate.style.setProperty("--tilt-x", (-ny * 3.5).toFixed(2) + "deg");
+          plate.style.setProperty("--tilt-y", (nx * 4.5).toFixed(2) + "deg");
+        });
+        heroFigure.addEventListener("pointerleave", function () {
+          heroFigure.classList.remove("is-tilting");
+          plate.style.setProperty("--tilt-x", "0deg");
+          plate.style.setProperty("--tilt-y", "0deg");
         });
       }
 
-      rows.forEach(function (row) {
-        row.addEventListener("click", function () {
-          select(row.getAttribute("data-metric"));
+      // Evidence rows and provenance panels.
+      var rows = Array.prototype.slice.call(document.querySelectorAll(".plot-row"));
+      var panels = Array.prototype.slice.call(document.querySelectorAll(".prov"));
+      if (rows.length && panels.length) {
+        var select = function (name) {
+          rows.forEach(function (row) {
+            row.setAttribute("aria-pressed", row.getAttribute("data-metric") === name ? "true" : "false");
+          });
+          panels.forEach(function (panel) {
+            panel.hidden = panel.getAttribute("data-prov") !== name;
+          });
+        };
+        rows.forEach(function (row, index) {
+          row.addEventListener("click", function () {
+            select(row.getAttribute("data-metric"));
+          });
+          row.addEventListener("keydown", function (event) {
+            var next;
+            if (event.key === "ArrowDown" || event.key === "ArrowRight") next = rows[(index + 1) % rows.length];
+            else if (event.key === "ArrowUp" || event.key === "ArrowLeft") next = rows[(index - 1 + rows.length) % rows.length];
+            else if (event.key === "Home") next = rows[0];
+            else if (event.key === "End") next = rows[rows.length - 1];
+            if (next) {
+              event.preventDefault();
+              next.focus();
+              select(next.getAttribute("data-metric"));
+            }
+          });
+        });
+        var initial = rows.filter(function (row) {
+          return row.getAttribute("aria-pressed") === "true";
+        })[0] || rows[0];
+        select(initial.getAttribute("data-metric"));
+      }
+
+      // Copy artifact path.
+      var copyButtons = Array.prototype.slice.call(document.querySelectorAll("[data-copy]"));
+      var fallbackCopy = function (text) {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (error) { ok = false; }
+        document.body.removeChild(area);
+        return ok;
+      };
+      copyButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var text = button.getAttribute("data-copy");
+          var label = button.querySelector("span");
+          var announce = function (ok) {
+            button.setAttribute("data-copied", ok ? "true" : "false");
+            if (label) label.textContent = ok ? "Copied" : "Select and copy";
+            window.setTimeout(function () {
+              button.removeAttribute("data-copied");
+              if (label) label.textContent = "Copy artifact path";
+            }, 1800);
+          };
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(function () { announce(true); }, function () { announce(fallbackCopy(text)); });
+          } else {
+            announce(fallbackCopy(text));
+          }
         });
       });
 
-      var initial = rows.filter(function (row) { return row.getAttribute("aria-pressed") === "true"; })[0] || rows[0];
-      select(initial.getAttribute("data-metric"));
+      // Print / save PDF.
+      var printButton = document.querySelector("[data-print]");
+      if (printButton) {
+        printButton.addEventListener("click", function () { window.print(); });
+      }
     })();
   </script>
 </body>
